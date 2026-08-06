@@ -7,7 +7,7 @@ As part of a structured data analytics master plan, I built a complete data pipe
 
 - [Project Structure](#project-structure)
 - [Tools](#tools)
-- [Key Insights and Deliverables](#key-insights--deliverables)
+- [Key Insights](#key-insights)
 - [Pipeline Overview](#pipeline-overview)
 - [File Descriptions](#file-descriptions)
 
@@ -26,7 +26,7 @@ As part of a structured data analytics master plan, I built a complete data pipe
 | **Power BI** | Dashboard creation and data visualization |
 | **ODBC Driver** | Power BI connection to DuckDB |
 
-## Key Insights and Deliverables
+## Key Insights
 
 ![Project Structure](Images/Dashboard.png)
 
